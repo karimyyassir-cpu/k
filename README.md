@@ -24,3 +24,6 @@ Vorschau im Browser: `cd remotion && npx remotion studio`
 
 ## Untertitel automatisch
 `bin/subtitles.py remotion/public/voice.wav remotion/public/project.json [de]` → Whisper-Wort-Zeitstempel, maximal 3 Wörter pro Einblendung, schreibt `captions` in die project.json und eine .srt neben die Audiodatei.
+
+## Video aus Drehbuch bauen
+`script/script.json` (Sätze auf DE mit EN- und AR-Untertitel, Quelle und Bild-Prompt pro Satz) → `bin/build.py <projektordner>` erzeugt Stimme, Szenen und Untertitel. Echte Sprachaufnahmen als `voice/NN.*`, Bilder als `remotion/public/NN.png|jpg|mp4` ablegen, dann erneut bauen.

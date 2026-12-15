@@ -2,7 +2,7 @@
 # Reinstall everything the studio needs in a fresh container
 set -euo pipefail
 cd "$(dirname "$0")"
-apt-get update -qq && apt-get install -y -qq espeak-ng sox fonts-dejavu-core fonts-liberation
+apt-get update -qq && apt-get install -y -qq espeak-ng sox fonts-dejavu-core fonts-liberation fonts-noto-core
 pip3 install -q --break-system-packages yt-dlp faster-whisper
 (cd templates/remotion && npm install --silent)
 for p in projects/*/remotion; do [ -e "$p/node_modules" ] || ln -s "$PWD/templates/remotion/node_modules" "$p/node_modules"; done
