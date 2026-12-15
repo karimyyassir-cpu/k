@@ -158,5 +158,7 @@
   }
  ],
  "voice": "voice.wav",
- "label": "KI-Rekonstruktion · AI recreation"
+ "label": "Fotos: Wikimedia Commons · teils Symbolbilder",
+ "music": "music.wav",
+ "musicVolume": 0.12
 }
