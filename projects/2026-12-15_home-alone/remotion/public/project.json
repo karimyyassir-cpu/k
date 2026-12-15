@@ -2,157 +2,157 @@
  "scenes": [
   {
    "src": "01.jpg",
-   "seconds": 2.979,
+   "seconds": 2.645,
    "zoom": "in"
   },
   {
    "src": "02.jpg",
-   "seconds": 5.183,
+   "seconds": 4.677,
    "zoom": "out"
   },
   {
    "src": "03.jpg",
-   "seconds": 4.86,
+   "seconds": 4.015,
    "zoom": "in"
   },
   {
    "src": "04.jpg",
-   "seconds": 6.421,
+   "seconds": 5.524,
    "zoom": "out"
   },
   {
    "src": "05.jpg",
-   "seconds": 4.136,
+   "seconds": 3.609,
    "zoom": "in"
   },
   {
    "src": "06.jpg",
-   "seconds": 3.828,
+   "seconds": 3.539,
    "zoom": "out"
   },
   {
    "src": "07.jpg",
-   "seconds": 3.872,
+   "seconds": 3.493,
    "zoom": "in"
   },
   {
    "src": "08.jpg",
-   "seconds": 4.158,
+   "seconds": 3.864,
    "zoom": "out"
   },
   {
    "src": "09.jpg",
-   "seconds": 4.481,
+   "seconds": 3.725,
    "zoom": "in"
   },
   {
    "src": "10.jpg",
-   "seconds": 5.019,
+   "seconds": 4.758,
    "zoom": "out"
   },
   {
    "src": "11.jpg",
-   "seconds": 3.303,
+   "seconds": 3.086,
    "zoom": "in"
   },
   {
    "src": "12.jpg",
-   "seconds": 5.733,
+   "seconds": 4.921,
    "zoom": "out"
   },
   {
    "src": "13.jpg",
-   "seconds": 7.749,
+   "seconds": 6.221,
    "zoom": "in"
   },
   {
    "src": "14.jpg",
-   "seconds": 4.752,
+   "seconds": 5.922,
    "zoom": "out"
   }
  ],
  "captions": [
   {
    "start": 0.0,
-   "end": 2.979,
+   "end": 2.645,
    "text": "This is how Home Alone was filmed.",
    "sub": "هكذا تم تصوير فيلم «وحدي في المنزل»."
   },
   {
-   "start": 2.979,
-   "end": 8.162,
+   "start": 2.645,
+   "end": 7.322,
    "text": "John Hughes got the idea while packing for a vacation: what if I left my son at home?",
    "sub": "جاءت الفكرة لجون هيوز وهو يحزم حقائبه للسفر: ماذا لو تركت ابني في المنزل؟"
   },
   {
-   "start": 8.162,
-   "end": 13.023,
+   "start": 7.322,
+   "end": 11.337,
    "text": "Warner Bros. shut the production down over the budget. Fox stepped in.",
    "sub": "أوقفت وارنر براذرز الإنتاج بسبب الميزانية، فتدخّلت فوكس."
   },
   {
-   "start": 13.023,
-   "end": 19.444,
+   "start": 11.337,
+   "end": 16.862,
    "text": "The famous house is real: 671 Lincoln Avenue in Winnetka, Illinois.",
    "sub": "المنزل الشهير حقيقي: 671 شارع لينكولن في وينيتكا بولاية إلينوي."
   },
   {
-   "start": 19.444,
-   "end": 23.58,
+   "start": 16.862,
+   "end": 20.471,
    "text": "But inside, only the staircase, the attic and the landing made it into the film.",
    "sub": "لكن من الداخل لم يظهر في الفيلم سوى الدرج والعلّية والممر."
   },
   {
-   "start": 23.58,
-   "end": 27.408,
+   "start": 20.471,
+   "end": 24.01,
    "text": "Everything else was rebuilt inside an empty high school gym.",
    "sub": "أما الباقي فأُعيد بناؤه داخل صالة رياضية مهجورة في مدرسة ثانوية."
   },
   {
-   "start": 27.408,
-   "end": 31.28,
+   "start": 24.01,
+   "end": 27.503,
    "text": "The flooded basement? The same school's empty swimming pool.",
    "sub": "والقبو المغمور بالمياه؟ كان حوض السباحة الفارغ في المدرسة نفسها."
   },
   {
-   "start": 31.28,
-   "end": 35.438,
+   "start": 27.503,
+   "end": 31.367,
    "text": "And the plane's first-class cabin stood on the basketball court.",
    "sub": "ومقصورة الدرجة الأولى في الطائرة بُنيت على ملعب كرة السلة."
   },
   {
-   "start": 35.438,
-   "end": 39.919,
+   "start": 31.367,
+   "end": 35.092,
    "text": "Kevin's gangster movie was shot in a single day, in black and white.",
    "sub": "فيلم العصابات الذي يشاهده كيفن صُوّر في يوم واحد، بالأبيض والأسود."
   },
   {
-   "start": 39.919,
-   "end": 44.938,
+   "start": 35.092,
+   "end": 39.85,
    "text": "The final stunts were done without safety harnesses, because they showed on camera.",
    "sub": "نُفّذت المشاهد الخطرة النهائية دون أحزمة أمان، لأنها كانت تظهر أمام الكاميرا."
   },
   {
-   "start": 44.938,
-   "end": 48.241,
+   "start": 39.85,
+   "end": 42.937,
    "text": "And the tarantula on Daniel Stern's face was real.",
    "sub": "والعنكبوت الرتيلاء على وجه دانيال ستيرن كان حقيقيًا."
   },
   {
-   "start": 48.241,
-   "end": 53.974,
+   "start": 42.937,
+   "end": 47.857,
    "text": "At O'Hare airport, thousands of extras ran: four 16-hour shooting days.",
    "sub": "في مطار أوهير ركض آلاف الكومبارس: أربعة أيام تصوير، كل يوم ست عشرة ساعة."
   },
   {
-   "start": 53.974,
-   "end": 61.723,
+   "start": 47.857,
+   "end": 54.078,
    "text": "Cost: 18 million dollars. Box office: 476 million. Twelve weeks at number one.",
    "sub": "التكلفة: 18 مليون دولار. الإيرادات: 476 مليونًا. اثنا عشر أسبوعًا في المركز الأول."
   },
   {
-   "start": 61.723,
-   "end": 66.475,
+   "start": 54.078,
+   "end": 60,
    "text": "One gym, 83 shooting days and a Christmas classic forever.",
    "sub": "صالة رياضية، وثلاثة وثمانون يوم تصوير، وكلاسيكية لعيد الميلاد إلى الأبد."
   }

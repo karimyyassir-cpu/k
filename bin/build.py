@@ -18,8 +18,8 @@ scenes, caps, parts, t = [], [], [], 0.0
 for i, s in enumerate(script["sentences"], 1):
     n = f"{i:02}"
     v = next(iter(sorted(glob.glob(f"{vdir}/{n}.*"))), None)
-    if not v:  # shortcut: robotic espeak placeholder, replaced by dropping a real voice file into voice/
-        v = f"{vdir}/{n}.wav"; run(f"{BIN}/tts-local.sh", s["de"], v)
+    if not v:  # free Piper voice; drop a recorded voice/NN.* to override
+        v = f"{vdir}/{n}.wav"; run(f"{BIN}/tts-local.sh", s.get("tts", s["de"]), v)  # "tts" = phonetic spelling for the voice only
     pad = f"{vdir}/.{n}_pad.wav"
     run("ffmpeg", "-y", "-v", "error", "-i", v, "-af", f"aresample=48000,apad=pad_dur={GAP}", "-ac", "2", pad)
     d = dur(pad); parts.append(pad)

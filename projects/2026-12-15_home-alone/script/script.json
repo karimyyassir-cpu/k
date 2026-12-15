@@ -9,28 +9,32 @@
    "en": "This is how Home Alone was filmed.",
    "ar": "هكذا تم تصوير فيلم «وحدي في المنزل».",
    "source": "Hook",
-   "prompt": "snowy suburban street at night, film crew with a large 35mm camera on a crane, a clapperboard held up in the foreground, a stately red-brick Georgian house glowing with Christmas lights in the background"
+   "prompt": "snowy suburban street at night, film crew with a large 35mm camera on a crane, a clapperboard held up in the foreground, a stately red-brick Georgian house glowing with Christmas lights in the background",
+   "tts": "So wurde Kewin, allein zu Haus, gedreht."
   },
   {
    "de": "Die Idee kam John Hughes beim Kofferpacken: Was, wenn ich meinen Sohn zu Hause lasse?",
    "en": "John Hughes got the idea while packing for a vacation: what if I left my son at home?",
    "ar": "جاءت الفكرة لجون هيوز وهو يحزم حقائبه للسفر: ماذا لو تركت ابني في المنزل؟",
    "source": "en.wikipedia Home_Alone, Development: Hughes quote about packing list",
-   "prompt": "close-up of an open vintage suitcase on a bed, a handwritten packing checklist on a yellow legal pad, a 1980s typewriter with a script page, warm desk lamp, no people"
+   "prompt": "close-up of an open vintage suitcase on a bed, a handwritten packing checklist on a yellow legal pad, a 1980s typewriter with a script page, warm desk lamp, no people",
+   "tts": "Die Idee kam Dschon Hjuhs beim Kofferpacken: Was, wenn ich meinen Sohn zu Hause lasse?"
   },
   {
    "de": "Warner Bros. stoppte die Produktion wegen des Budgets. Fox sprang ein.",
    "en": "Warner Bros. shut the production down over the budget. Fox stepped in.",
    "ar": "أوقفت وارنر براذرز الإنتاج بسبب الميزانية، فتدخّلت فوكس.",
    "source": "en.wikipedia Home_Alone, Development: Warner shut down production, Fox took up Hughes on his offer",
-   "prompt": "1990 film production office, a budget memo stamped STOPPED lying on a cluttered desk next to a beige telephone and coffee cups, script pages, storyboards pinned on a cork wall, no people"
+   "prompt": "1990 film production office, a budget memo stamped STOPPED lying on a cluttered desk next to a beige telephone and coffee cups, script pages, storyboards pinned on a cork wall, no people",
+   "tts": "Worner Braddas stoppte die Produktion wegen des Budschets. Fox sprang ein."
   },
   {
    "de": "Das berühmte Haus steht wirklich: 671 Lincoln Avenue in Winnetka, Illinois.",
    "en": "The famous house is real: 671 Lincoln Avenue in Winnetka, Illinois.",
    "ar": "المنزل الشهير حقيقي: 671 شارع لينكولن في وينيتكا بولاية إلينوي.",
    "source": "en.wikipedia Home_Alone, Filming: exterior at 671 Lincoln Avenue, Winnetka",
-   "prompt": "wide daytime shot of a three-story red-brick Georgian house in winter, film equipment trucks and light stands on the snowy driveway, crew members in winter jackets carrying cables, seen from across the street"
+   "prompt": "wide daytime shot of a three-story red-brick Georgian house in winter, film equipment trucks and light stands on the snowy driveway, crew members in winter jackets carrying cables, seen from across the street",
+   "tts": "Das berühmte Haus steht wirklich: 671 Linken Äwenju in Winnetka, Illinoi."
   },
   {
    "de": "Von innen schafften es nur Treppe, Dachboden und Flur in den Film.",
@@ -44,7 +48,8 @@
    "en": "Everything else was rebuilt inside an empty high school gym.",
    "ar": "أما الباقي فأُعيد بناؤه داخل صالة رياضية مهجورة في مدرسة ثانوية.",
    "source": "en.wikipedia Home_Alone, Filming: sets built in disused gym of New Trier High School west campus",
-   "prompt": "wide shot inside an old high school gymnasium, basketball hoops and bleachers visible, a fully furnished 1990 living room and kitchen set built in the middle of the gym floor, studio lights on stands, crew working"
+   "prompt": "wide shot inside an old high school gymnasium, basketball hoops and bleachers visible, a fully furnished 1990 living room and kitchen set built in the middle of the gym floor, studio lights on stands, crew working",
+   "tts": "Alles andere baute man in der leeren Turnhalle einer Haiskuhl nach."
   },
   {
    "de": "Der überflutete Keller? Das leere Schwimmbecken derselben Schule.",
@@ -65,28 +70,32 @@
    "en": "Kevin's gangster movie was shot in a single day, in black and white.",
    "ar": "فيلم العصابات الذي يشاهده كيفن صُوّر في يوم واحد، بالأبيض والأسود.",
    "source": "en.wikipedia Home_Alone, Filming: Angels with Filthy Souls shot in one day on black-and-white negative with 1940s props",
-   "prompt": "a 1940s gangster office film set with wood paneling, a vintage desk, a fedora and a prop tommy gun, a black-and-white film camera magazine labeled with tape, crew from behind, moody hard light"
+   "prompt": "a 1940s gangster office film set with wood paneling, a vintage desk, a fedora and a prop tommy gun, a black-and-white film camera magazine labeled with tape, crew from behind, moody hard light",
+   "tts": "Kewins Gängster-Film entstand an einem einzigen Tag, in Schwarzweiß."
   },
   {
    "de": "Die finalen Stunts liefen ohne Sicherungsseile, sie wären im Bild sichtbar gewesen.",
    "en": "The final stunts were done without safety harnesses, because they showed on camera.",
    "ar": "نُفّذت المشاهد الخطرة النهائية دون أحزمة أمان، لأنها كانت تظهر أمام الكاميرا.",
    "source": "en.wikipedia Home_Alone, Filming: final stunts performed without safety harnesses",
-   "prompt": "a stuntman in a winter coat seen from behind slipping on icy front steps of a brick house at night, crash mats just out of frame, stunt coordinator watching, camera on tripod, snow falling"
+   "prompt": "a stuntman in a winter coat seen from behind slipping on icy front steps of a brick house at night, crash mats just out of frame, stunt coordinator watching, camera on tripod, snow falling",
+   "tts": "Die finalen Stants liefen ohne Sicherungsseile, sie wären im Bild sichtbar gewesen."
   },
   {
    "de": "Und die Vogelspinne auf Daniel Sterns Gesicht war echt.",
    "en": "And the tarantula on Daniel Stern's face was real.",
    "ar": "والعنكبوت الرتيلاء على وجه دانيال ستيرن كان حقيقيًا.",
    "source": "en.wikipedia Home_Alone, Filming: the tarantula that walks on Stern's face was real",
-   "prompt": "macro shot of a real hairy tarantula sitting on an animal handler's gloved hand on a film set, a glass terrarium and a camera lens softly out of focus in the background"
+   "prompt": "macro shot of a real hairy tarantula sitting on an animal handler's gloved hand on a film set, a glass terrarium and a camera lens softly out of focus in the background",
+   "tts": "Und die Vogelspinne auf Dänjel Störns Gesicht war echt."
   },
   {
    "de": "Am Flughafen O'Hare rannten Tausende Statisten: vier Drehtage à 16 Stunden.",
    "en": "At O'Hare airport, thousands of extras ran: four 16-hour shooting days.",
    "ar": "في مطار أوهير ركض آلاف الكومبارس: أربعة أيام تصوير، كل يوم ست عشرة ساعة.",
    "source": "en.wikipedia Home_Alone, Filming: four sixteen-hour days at O'Hare; Senta Moses: thousands of extras",
-   "prompt": "a busy 1990 airport terminal concourse, crowds of extras in winter coats running with luggage, motion blur, a camera crew on a dolly in the foreground, no readable airline logos"
+   "prompt": "a busy 1990 airport terminal concourse, crowds of extras in winter coats running with luggage, motion blur, a camera crew on a dolly in the foreground, no readable airline logos",
+   "tts": "Am Flughafen O-Häar rannten Tausende Statisten: vier Drehtage mit je 16 Stunden."
   },
   {
    "de": "Kosten: 18 Millionen Dollar. Einspiel: 476 Millionen. Zwölf Wochen auf Platz eins.",
