@@ -4,3 +4,11 @@
 04|https://commons.wikimedia.org/wiki/File:Home_Alone_House_2026.jpg|self|cc-by-4.0|[[User:Kidfly182|Kidfly182]]
 05|https://commons.wikimedia.org/wiki/File:Narrow_interior_wooden_staircase_low-angle_perspective.jpg|self|cc-zero|[[User:Wiki.cullin|Wiki.cullin]]
 06|https://commons.wikimedia.org/wiki/File:Central_Catholic_High_School_gymnasium,_Bloomington_Illinois.JPG|self|cc-zero|[[User:EyeTripleE|EyeTripleE]]
+07|https://commons.wikimedia.org/wiki/File:Empty_swimming_pool_at_Kuntatalo.jpg|self|cc-by-sa-4.0|GFDL|[[User:JIP|JIP]]
+08|https://commons.wikimedia.org/wiki/File:JAL_First_Class_domestic_seats.jpg|cc-by-sa-2.0|https://www.flickr.com/photos/hyougushi
+09|https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_The_Exhibition_-_LACMA_-_Mitchell_BNC_Camera_(8998529347).jpg|cc-by-sa-2.0|[https://www.flickr.com/people/51304282@N02 Matthew J. Cotter] from Wigan, United Kingdom
+10|https://commons.wikimedia.org/wiki/File:Von_Rosen,_stunt_performer,_1955.jpg|LICENSE?|PIX Magazine photographer
+11|https://commons.wikimedia.org/wiki/File:Brachypelma_smithi_2009_G03.jpg|PD-self|[[User:George Chernilevsky|George Chernilevsky]]
+12|https://commons.wikimedia.org/wiki/File:Concourse_B,_Chicago_O'Hare_airport.jpg|self|cc-by-sa-4.0|[[User:Dllu|Dllu]]
+13|https://commons.wikimedia.org/wiki/File:Home_Alone_house_-01-_(9807303934).jpg|cc-by-sa-2.0|[https://www.flickr.com/people/64873675@N00 Ben Schumin] from Montgomery Village, Maryland, USA
+14|https://commons.wikimedia.org/wiki/File:Eads_School_Gymnasium.JPG|self|cc-by-3.0|[[User:Denverjeffrey|Jeffrey Beall]]
