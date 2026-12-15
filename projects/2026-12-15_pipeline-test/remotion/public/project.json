@@ -1,0 +1,37 @@
+{
+ "scenes": [
+  {
+   "src": "s1.jpg",
+   "seconds": 3,
+   "zoom": "in"
+  },
+  {
+   "src": "s2.jpg",
+   "seconds": 3.5,
+   "zoom": "out"
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 0.6,
+   "text": "Dies ist ein"
+  },
+  {
+   "start": 0.6,
+   "end": 2.54,
+   "text": "Test des Videostudios."
+  },
+  {
+   "start": 2.54,
+   "end": 3.72,
+   "text": "Bild, Ton und"
+  },
+  {
+   "start": 3.72,
+   "end": 5.4,
+   "text": "Untertitel funktionieren."
+  }
+ ],
+ "voice": "voice.wav"
+}
