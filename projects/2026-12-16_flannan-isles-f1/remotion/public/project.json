@@ -1,1 +1,155 @@
-{"scenes":[],"captions":[]}
+{
+ "scenes": [
+  {
+   "src": "01.mp4",
+   "seconds": 6.0,
+   "start": 0,
+   "bw": false,
+   "audio": true
+  },
+  {
+   "src": "02.mp4",
+   "seconds": 6.3,
+   "start": 0,
+   "bw": false,
+   "audio": true
+  },
+  {
+   "src": "03.mp4",
+   "seconds": 6.5,
+   "start": 1.0,
+   "bw": false,
+   "audio": true
+  },
+  {
+   "src": "04.mp4",
+   "seconds": 7.4,
+   "start": 0,
+   "bw": false,
+   "audio": true
+  },
+  {
+   "src": "05.mp4",
+   "seconds": 5.8,
+   "start": 0,
+   "bw": false,
+   "audio": true
+  },
+  {
+   "src": "06.mp4",
+   "seconds": 5.2,
+   "start": 1.6,
+   "bw": false,
+   "audio": true
+  },
+  {
+   "src": "07.mp4",
+   "seconds": 5.0,
+   "start": 0,
+   "bw": true,
+   "audio": true
+  },
+  {
+   "src": "08.mp4",
+   "seconds": 7.8,
+   "start": 0,
+   "bw": false,
+   "audio": true
+  },
+  {
+   "src": "end.png",
+   "seconds": 3.0,
+   "start": 0,
+   "bw": false,
+   "audio": false
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 3.4,
+   "text": "1900: three men vanished from an island.",
+   "sub": "عام 1900 اختفى ثلاثة رجال من جزيرة."
+  },
+  {
+   "start": 3.4,
+   "end": 6.0,
+   "text": "They have never been found.",
+   "sub": "ولم يُعثر عليهم حتى اليوم."
+  },
+  {
+   "start": 6.0,
+   "end": 12.2,
+   "text": "No flag. And no one at the landing.",
+   "sub": "لا عَلَم. ولا أحد عند المرسى."
+  },
+  {
+   "start": 14.5,
+   "end": 17.9,
+   "text": "Something's wrong. I'm going up alone.",
+   "sub": "هناك شيء غير طبيعي. سأصعد وحدي."
+  },
+  {
+   "start": 18.8,
+   "end": 26.1,
+   "text": "Ducat? Marshall? … MacArthur!",
+   "sub": "دوكات؟ مارشال؟ … ماك آرثر!"
+  },
+  {
+   "start": 26.2,
+   "end": 29.2,
+   "text": "The ashes are cold.",
+   "sub": "الرماد بارد."
+  },
+  {
+   "start": 29.8,
+   "end": 31.9,
+   "text": "For days.",
+   "sub": "منذ أيام."
+  },
+  {
+   "start": 32.4,
+   "end": 35.0,
+   "text": "One of them went out without a coat.",
+   "sub": "أحدهم خرج بلا معطف."
+  },
+  {
+   "start": 35.0,
+   "end": 37.1,
+   "text": "In this storm?",
+   "sub": "في هذه العاصفة؟"
+  },
+  {
+   "start": 37.2,
+   "end": 39.6,
+   "text": "To the west side! Quick!",
+   "sub": "إلى الجهة الغربية! بسرعة!"
+  },
+  {
+   "start": 42.2,
+   "end": 46.6,
+   "text": "The last entry … December 15th.",
+   "sub": "آخر تدوين … ١٥ ديسمبر."
+  },
+  {
+   "start": 47.0,
+   "end": 49.9,
+   "text": "After that – nothing.",
+   "sub": "بعد ذلك… لا شيء."
+  },
+  {
+   "start": 50.0,
+   "end": 53.0,
+   "text": "What happened on the west side?",
+   "sub": "ماذا حدث في الجهة الغربية؟"
+  }
+ ],
+ "label": "FLANNAN ISLES · PART 1",
+ "hook": {
+  "lines": [
+   "1900 verschwanden drei Männer von einer Insel.",
+   "Bis heute hat man sie nicht gefunden."
+  ],
+  "until": 4.0
+ }
+}
