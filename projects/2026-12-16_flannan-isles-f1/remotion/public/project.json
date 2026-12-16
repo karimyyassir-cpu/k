@@ -50,6 +50,13 @@
    "audio": true
   },
   {
+   "src": "09.mp4",
+   "seconds": 7.0,
+   "start": 0,
+   "bw": false,
+   "audio": true
+  },
+  {
    "src": "08.mp4",
    "seconds": 7.8,
    "start": 0,
@@ -127,19 +134,31 @@
   },
   {
    "start": 42.2,
-   "end": 46.6,
+   "end": 44.6,
+   "text": "They're gone!",
+   "sub": "لقد اختفوا!"
+  },
+  {
+   "start": 45.0,
+   "end": 47.8,
+   "text": "All three of them!",
+   "sub": "الثلاثة جميعًا!"
+  },
+  {
+   "start": 49.2,
+   "end": 53.6,
    "text": "The last entry … December 15th.",
    "sub": "آخر تدوين … ١٥ ديسمبر."
   },
   {
-   "start": 47.0,
-   "end": 49.9,
+   "start": 54.0,
+   "end": 56.9,
    "text": "After that – nothing.",
    "sub": "بعد ذلك… لا شيء."
   },
   {
-   "start": 50.0,
-   "end": 53.0,
+   "start": 57.0,
+   "end": 60.0,
    "text": "What happened on the west side?",
    "sub": "ماذا حدث في الجهة الغربية؟"
   }

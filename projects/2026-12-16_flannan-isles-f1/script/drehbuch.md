@@ -5,9 +5,9 @@ Die drei Leuchtturmwärter James Ducat, Thomas Marshall und Donald MacArthur sin
 keine Flagge, niemand am Anleger, Betten leer, Uhr stehen geblieben, Feuer seit Tagen aus, ein Ölzeug hängt noch am Haken, letzter Eintrag auf der Schiefertafel: 15. Dezember, morgens.
 Die Rückblende (Sturm an der Westseite) ist eine Nachstellung der gängigsten Erklärung, kein Beleg.
 
-Format: 9:16, 53 s, Deutsch gesprochen, Untertitel Englisch (weiß) + Arabisch (gelb), Veo 3.1 Lite (Ton + Lippensynchronität).
+Format: 9:16, 60 s, Deutsch gesprochen, Untertitel Englisch (weiß) + Arabisch (gelb), Veo 3.1 Lite (Ton + Lippensynchronität).
 
-**Umgesetzt (Sparversion, 8 Einstellungen):** Shots 01, 02, 03, 05, 06, 07, 08, 12 der Liste unten; 04, 09, 10, 11 entfallen. Schnittliste: `script/schnitt.py`. Verbrauch: ca. 11.300 ElevenLabs-Credits (inkl. Probe-Clip).
+**Umgesetzt (9 Einstellungen + Endkarte):** Shots 01, 02, 03, 05, 06, 07, 08, 09, 12 der Liste unten (Clip-Dateien 01–09); 04, 10, 11 entfallen. Schnittliste: `script/schnitt.py`. Verbrauch: ca. 12.500 ElevenLabs-Credits (inkl. Probe-Clip).
 
 **Hook (0–4 s, oben):** „1900 verschwanden drei Männer von einer Insel.“ (weiß) / „Bis heute hat man sie nicht gefunden.“ (gelb)
 **Stempel (danach durchgehend, oben):** `FLANNAN ISLES · PART 1`

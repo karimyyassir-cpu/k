@@ -13,6 +13,7 @@ CUTS = [
     ("06.mp4", 1.6, 5.2, False, [(2.0, 4.6, "One of them went out without a coat.", "أحدهم خرج بلا معطف."),
                                   (4.6, 6.7, "In this storm?", "في هذه العاصفة؟")]),
     ("07.mp4", 0, 5.0, True, [(0, 2.4, "To the west side! Quick!", "إلى الجهة الغربية! بسرعة!")]),
+    ("09.mp4", 0, 7.0, False, [(0, 2.4, "They're gone!", "لقد اختفوا!"), (2.8, 5.6, "All three of them!", "الثلاثة جميعًا!")]),
     ("08.mp4", 0, 7.8, False, [(0, 4.4, "The last entry … December 15th.", "آخر تدوين … ١٥ ديسمبر."),
                                 (4.8, 7.7, "After that – nothing.", "بعد ذلك… لا شيء.")]),
     ("end.png", 0, 3.0, False, [(0, 3.0, "What happened on the west side?", "ماذا حدث في الجهة الغربية؟")]),
