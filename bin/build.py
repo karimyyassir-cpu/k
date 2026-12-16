@@ -23,7 +23,7 @@ for i, s in enumerate(script["sentences"], 1):
     pad = f"{vdir}/.{n}_pad.wav"
     run("ffmpeg", "-y", "-v", "error", "-i", v, "-af", f"aresample=48000,apad=pad_dur={GAP}", "-ac", "2", pad)
     d = dur(pad); parts.append(pad)
-    img = next(iter(sorted(glob.glob(f"{pub}/{n}.png") + glob.glob(f"{pub}/{n}.jpg") + glob.glob(f"{pub}/{n}.mp4"))), None)
+    img = next(iter(glob.glob(f"{pub}/{n}.mp4") + glob.glob(f"{pub}/{n}.png") + glob.glob(f"{pub}/{n}.jpg")), None)  # a clip beats a photo
     if not img:
         img = f"{pub}/{n}.jpg"
         run("convert", "-size", "1080x1920", "gradient:#1a1a1a-#3a2a1a", "-fill", "#bbbbbb", "-font", "DejaVu-Sans",
