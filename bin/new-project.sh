@@ -6,5 +6,6 @@ P="$S/projects/$(date +%F)_$1"; [ -e "$P" ] && { echo "exists: $P"; exit 1; }
 mkdir -p "$P"/{source,research,script,render,qc}
 mkdir -p "$P/remotion" && (cd "$S/templates/remotion" && tar cf - --exclude=node_modules .) | tar xf - -C "$P/remotion"
 ln -s "$S/templates/remotion/node_modules" "$P/remotion/node_modules"   # share deps, saves ~300 MB per project
+mkdir -p "$P/remotion/public"   # template has no public/ in git
 echo '{"scenes":[],"captions":[]}' > "$P/remotion/public/project.json"
 echo "$P"
