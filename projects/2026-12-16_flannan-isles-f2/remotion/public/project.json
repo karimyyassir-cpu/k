@@ -1,0 +1,160 @@
+{
+ "scenes": [
+  {
+   "src": "01.mp4",
+   "seconds": 8.0,
+   "start": 0,
+   "bw": false,
+   "audio": true
+  },
+  {
+   "src": "02.mp4",
+   "seconds": 8.0,
+   "start": 0,
+   "bw": false,
+   "audio": true
+  },
+  {
+   "src": "03.mp4",
+   "seconds": 8.0,
+   "start": 0,
+   "bw": false,
+   "audio": true
+  },
+  {
+   "src": "04.mp4",
+   "seconds": 8.0,
+   "start": 0,
+   "bw": false,
+   "audio": true
+  },
+  {
+   "src": "05.mp4",
+   "seconds": 8.0,
+   "start": 0,
+   "bw": true,
+   "audio": true
+  },
+  {
+   "src": "06.mp4",
+   "seconds": 8.0,
+   "start": 0,
+   "bw": false,
+   "audio": true
+  },
+  {
+   "src": "07.mp4",
+   "seconds": 8.0,
+   "start": 0,
+   "bw": false,
+   "audio": true
+  },
+  {
+   "src": "end.png",
+   "seconds": 4.0,
+   "start": 0,
+   "bw": false,
+   "audio": false
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 3.2,
+   "text": "A one-ton boulder had been moved.",
+   "sub": "صخرة تزن طنًا… أُزيحت من مكانها."
+  },
+  {
+   "start": 3.3,
+   "end": 5.8,
+   "text": "The light must not go out.",
+   "sub": "يجب ألّا ينطفئ الضوء."
+  },
+  {
+   "start": 8.0,
+   "end": 10.6,
+   "text": "This rock weighs over a ton.",
+   "sub": "هذه الصخرة تزن أكثر من طن."
+  },
+  {
+   "start": 13.4,
+   "end": 15.4,
+   "text": "And yesterday it was somewhere else.",
+   "sub": "وبالأمس كانت في مكان آخر."
+  },
+  {
+   "start": 16.0,
+   "end": 17.4,
+   "text": "The railing.",
+   "sub": "الدرابزين."
+  },
+  {
+   "start": 20.2,
+   "end": 23.0,
+   "text": "Bent like wire.",
+   "sub": "مثنيّ كالسلك."
+  },
+  {
+   "start": 26.2,
+   "end": 27.7,
+   "text": "Even up here…",
+   "sub": "حتى هنا في الأعلى…"
+  },
+  {
+   "start": 27.7,
+   "end": 29.6,
+   "text": "the sea tore the grass away.",
+   "sub": "اقتلع البحر العشب."
+  },
+  {
+   "start": 32.0,
+   "end": 34.2,
+   "text": "Watch out – the wave!",
+   "sub": "انتبهوا… الموجة!"
+  },
+  {
+   "start": 40.0,
+   "end": 43.2,
+   "text": "They were swept away by a giant wave.",
+   "sub": "جرفتهم موجة هائلة."
+  },
+  {
+   "start": 45.3,
+   "end": 47.3,
+   "text": "That's what I'll write in my report.",
+   "sub": "هذا ما سأكتبه في تقريري."
+  },
+  {
+   "start": 48.0,
+   "end": 49.2,
+   "text": "Storm.",
+   "sub": "عاصفة."
+  },
+  {
+   "start": 50.7,
+   "end": 52.6,
+   "text": "Ducat is quiet.",
+   "sub": "دوكات صامت."
+  },
+  {
+   "start": 53.6,
+   "end": 55.6,
+   "text": "MacArthur is crying.",
+   "sub": "ماك آرثر يبكي."
+  },
+  {
+   "start": 56.0,
+   "end": 60.0,
+   "text": "These entries never existed.",
+   "sub": "هذه التدوينات لم تكن موجودة قط."
+  }
+ ],
+ "label": "FLANNAN ISLES · PART 2",
+ "hook": {
+  "lines": [
+   "Ein tonnenschwerer Felsen war verschoben.",
+   "Wer – oder was – war das?"
+  ],
+  "until": 3.2
+ }
+}
